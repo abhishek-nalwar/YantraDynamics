@@ -1,0 +1,8 @@
+{
+  "name": "YantraDynamics",
+  "description": "A block-based coding educational app for kids to control a Mini Robotic Arm over Bluetooth or USB Serial.",
+  "requestFramePermissions": [
+    "bluetooth",
+    "serial"
+  ]
+}
